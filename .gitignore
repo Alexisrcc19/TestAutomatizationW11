@@ -1,0 +1,10 @@
+# Archivos de compilación
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+# Configuración temporal de VS
+.vs/
